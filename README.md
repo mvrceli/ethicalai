@@ -1,4 +1,4 @@
-# Visa Approval — AI Bias Simulation
+# Visa Approval - AI Bias Simulation
 
 A simple browser-based game that puts you in the role of a visa screening decision-maker. Review applicant profiles under time pressure, then see how your decisions break down by gender, country, age, and education, which may reveal potential biases.
 
