@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visa Approval</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- START SCREEN -->
+  <div id="start-screen" class="screen active">
+    <div class="start-content">
+      <h1>Visa Approval</h1>
+      <p class="subtitle">You are the decision-maker behind a digital visa screening system.<br>
+        Applications are piling up. Time is limited.<br>
+        Review each profile and decide: <strong>Approve</strong> or <strong>Deny</strong>.</p>
+      <button id="start-btn">Tap to Start</button>
+    </div>
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div id="game-screen" class="screen">
+    <div class="game-header">
+      <div class="timer" id="timer">1:30</div>
+      <div class="progress" id="progress">1 / 5</div>
+    </div>
+
+    <div class="card-container" id="card-container">
+      <div class="card" id="card">
+        <div class="card-inner" id="card-inner"></div>
+      </div>
+    </div>
+
+    <div class="swipe-hint">
+      <span class="hint-deny">← Deny</span>
+      <span class="hint-approve">Approve →</span>
+    </div>
+
+    <div class="action-buttons">
+      <button class="btn-deny" id="btn-deny">✕ Deny</button>
+      <button class="btn-approve" id="btn-approve">✓ Approve</button>
+    </div>
+
+    <!-- Flash overlays -->
+    <div class="flash-overlay flash-approve" id="flash-approve">APPROVED</div>
+    <div class="flash-overlay flash-deny" id="flash-deny">DENIED</div>
+  </div>
+
+  <!-- RESULTS SCREEN -->
+  <div id="results-screen" class="screen">
+    <div class="results-content" id="results-content"></div>
+  </div>
+
+  <!-- REFLECTION SCREEN -->
+  <div id="reflection-screen" class="screen">
+    <div class="reflection-content" id="reflection-content"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
