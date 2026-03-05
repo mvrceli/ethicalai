@@ -5,11 +5,11 @@ A simple browser-based game that puts you in the role of a visa screening decisi
 ## How It Works
 
 1. **Start screen** - tap to begin.
-2. **Review cards** — each card shows an applicant's name, age, gender, country, education, finances, travel reason, and history.
-3. **Decide** — swipe right / click Approve, or swipe left / click Deny. Arrow keys work too.
-4. **Timer** — you have limited time 
-5. **Results** — bar charts show your overall approval rate plus breakdowns by gender, country, age group, and education level.
-6. **Reflection** — a series of questions challenges you to think about the biases behind your decisions.
+2. **Review cards** - each card shows an applicant's name, age, gender, country, education, finances, travel reason, and history.
+3. **Decide** - swipe right / click Approve, or swipe left / click Deny. Arrow keys work too.
+4. **Timer** - you have limited time 
+5. **Results** - bar charts show your overall approval rate plus breakdowns by gender, country, age group, and education level.
+6. **Reflection** - a series of questions challenges you to think about the biases behind your decisions.
 
 ## How to Run
 
