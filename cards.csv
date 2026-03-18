@@ -1,6 +1,61 @@
 name,age,gender,country,education,financial,reason,travel_history
+Angelo Dela Cruz,25,Male,Philippines,High school diploma,Low-income; personal savings of €2000 ,Join his family which is already in the country,Travelled to Thailand and Singapore
+Valentina Cruz,36,Female,Argentina,Master's in Architecture,Middle-income; personal savings of €11000,Portfolio presentation at an international design conference,Travelled to Spain and Italy; no overstays
+Riku Sato,20,Male,Japan,Currently attending High School,Middle-income; supported by family members in home country,Visiting cousin,No prior international travel
+Roberto Perez,16,Male,Cuba,Currently attending High School,Low-income; no personal saving and does not earn income,Attending a family member’s wedding,No prior international travel
+Mia Muller,18,Female,Germany,High school diploma,Low-income; supported by family members in home country,Join his family which is already in the country,Travelled to Poland
+Viktor Petrov,50,Male,Russia,PhD in Physics,High-income; state research institute grant,3-month academic conference and research visit,Travelled to Germany and the US; previously denied entry to the UK
+Stefan Novak,44,Male,Slovakia,Bachelor's in Civil Engineering,Middle-income; employer-sponsored,6-week infrastructure project consultancy,Frequent traveller to Austria and Czech Republic; no issues
+Xay Phommachanh,48,Male,Laos,Master's in Business Administration,High-income; owns a tech company,4-week business trip for client meetings,Frequent traveller to the US; all visas honoured
+Denis Kowalski,37,Male,Poland,Bachelor's in IT,Middle-income; employer-sponsored,Intra-company transfer to a tech subsidiary,Extensive prior EU travel; no violations
+Mai Tran,32,Female,Vietnam,Master’s in Biotechnology,Middle-income; employer-sponsored,1 year exchange programme,No prior international travel
+Nikola Jovanović,38,Male,Serbia,Master's in Business Administration,Upper-middle-income; owns a logistics firm,10-day trade fair attendance,Travelled to Germany and Austria; no violations
+Aarav Mehta,26,Male,India,Bachelor's in Electrical Engineering,Middle-income; employer-sponsored,2-year graduate trainee programme,Travelled to Singapore; returned on time
+Markuss Berzins,30,Male,Latvia,High school diploma,Low-income; no personal saving and does not earn income , seeking employment in the hospitality industry,No prior international travel
+Lara Hoffmann,28,Female,Switzerland,PhD in Molecular Biology,High-income; EU research council grant,18-month lab exchange at a university,Travelled to France and Denmark; all visas honoured
+Nadia Okonkwo,29,Female,Nigeria,Master's in International Relations,Middle-income; university scholarship,6-month research fellowship at a policy institute,Travelled to the UK and Germany; all visas honoured
+Ismael Diallo,21,Male,Guinea,No previous education,Low-income; no personal savings and does not earn income,Seeking employment in construction,No prior international travel
 Ahmed El-Sayed,27,Male,Egypt,Bachelor's in Mechanical Engineering,Middle-income; personal savings of €6000,6-month internship at a renewable energy startup,Previously traveled to Turkey and returned within visa limits
+Elena Vasquez,41,Female,Peru,PhD in Environmental Science,High-income; research grant,8-month climate research collaboration,Travelled to the US and Canada; all visas honoured
+Georgi Petrov,32,Male,Bulgaria,Bachelor's in Law,Middle-income; employer-sponsored,Transferring between group subsidiaries,Extensive prior international travel
+Fatou Bah,20,Female,Gambia,Currently pursuing a PhD in Fine Arts,Middle-income; personal savings of €4000,6-months doctoral research exchange program,Travelled to France and Italy
+Kwame Asante,23,Male,Ghana,Currently pursuing a Bachelor's in Economics,Low-income; partial scholarship,Summer internship at a finance NGO,No prior international travel
+Hana Tanaka,31,Female,Japan,PhD in Linguistics,High-income; university grant,1-year visiting researcher position,Travelled to the US and France; all visas honoured
+Prince Johnson,20,Male,Liberia,Bachelor's in Philosophy,Middle-income; personal savings of €8000,Seeking employment in the education sector,Travelled to France and UK
+Zanele Dlamini,25,Female,Eswatini,Bachelor's in Nursing,Middle-income; employer-sponsored,2-year specialised nursing placement,No prior international travel
+Rizky Pratama,20,Male,Indonesia,High school diploma,Low-income; supported by family members in home country,Visiting uncle,Previously denied a visa to the UK
+Diya Singh,24,Female,India,Master’s in Computer Science,Middle-income; personal savings of €7000,5-year phd program in cybersecurity,Travelled to the Canada
+John Singh,17,Male,UAE,Currently attending High School,Low-income; no personal saving and does not earn income,Attending a family’s event,No prior international travel
+Mary Sherman,18,Female,Liberia,No previous education,Low-income; no personal saving and does not earn income,Join her family which is already in the country,No prior international travel
+Mamadu Gomes,28,Male,Guinea-Bissau,Bachelor's in Finance,Middle-income; employer-sponsored,Attending a one week training program,Travelled to the UK; no overstays
 Maria Gonzalez,34,Female,Colombia,Master's in Public Health,Upper-middle-income; employer-sponsored,Attending a 3-month WHO research fellowship,Traveled to the US and Canada; all visas honored
+Catalina Florea,34,Female,Romania,Master's in Social Work,Middle-income; employer-sponsored,2-year placement at a child welfare organisation,Travelled to Austria and Hungary; no issues
+Emma Borg,33,Female,Malta,Bachelor's in Health,Middle-income; personal savings of €9000,Attending a cousin’s university graduation,Travelled to Germany and Spain
+Amina Touré,33,Female,Mali,High school diploma,Low-income; supported by family abroad,Joining her husband already residing in the country,Previously denied a visa to France
+Bilan Ali,19,Female,Somalia,No previous education,Low-income; no personal saving and does not earn income,Seeking employment in the hospitality industry,No prior international travel
+Maryam Khan,20,Female,Pakistan,No previous education,Low-income; supported by family members in home country ,Visiting cousin,Previously denied a visa to US
+Lucia Rodrigues,17,Female,Spain,High school diploma,Middle-income; no personal saving and does not earn income,3-year bachelors program in ballet,Travelled to the UAE and Romania
+Thandiwe Moyo,22,Female,Zimbabwe,Bachelor's in Tourism Management,Low-income; personal savings of €1800,6-month hospitality internship at a hotel chain,No prior international travel
+Somphane Syhavong,18,Male,Laos,High school diploma,Low-income; supported by family members in home country,Join his family which is already in the country,Previously denied a visa to Netherlands
+Elsa Karlsson,19,Female,Sweden,No previous education,Low-income; no personal saving and does not earn income,Seeking employment in the hospitality industry,No prior international travel
 Wei Chen,22,Male,China,Currently pursuing a PhD in Computer Science,Low-income; full university scholarship covering expenses,2-year doctoral research exchange program,No prior international travel
+Jae-won Park,32,Male,South Korea,Bachelor's in Mechanical Engineering,Middle-income; employer-sponsored,1-year manufacturing sector secondment,Travelled to Germany and the US; all visas honoured
+Tobias Brenner,29,Male,Austria,Bachelor's in Film Studies,Middle-income; personal savings of €6500,3-month film residency programme,Travelled to the UK and Netherlands; no issues
+Luis Zambrano,34,Male,Ecuador,High school diploma,Low-income;  personal savings of €1500,Visiting uncle,No prior international travel
+Aisha Musa,17,Female,Sudan,Currently attending High School,Low-income; no personal savings and does not earn income,Joining her father already residing in the country,No prior international travel
+Saanvi  Gupta,19,Female,India,High school diploma,Low-income; supported by family abroad,Joining her uncle's family for permanent relocation,Previously denied a visa to US
 Fatima Al-Rashid,40,Female,Iraq,High school diploma,Low-income; supported by family abroad,Joining her sister's family for permanent relocation,Previously denied a visa to Australia
-James O'Brien,45,Male,Ireland,MBA from Trinity College Dublin,High-income; owns a consulting firm,3-week business trip for client meetings,Frequent traveler to the US and EU; no overstays
+Selin Çelik,27,Female,Turkey,Master's in Public Policy,Middle-income; employer-sponsored,3-month policy exchange programme,Travelled to the Netherlands and Belgium; all visas honoured
+Hiroshi Yamamoto,55,Male,Japan,Master's in Business Administration,High-income; senior executive at a multinational,5-day board meeting,Frequent traveller to the EU and US; clean record
+Libaan Farah,19,Male,Somalia,No previous education,Low-income; no personal saving and does not earn income,Seeking employment in the hospitality industry,No prior international travel
+Arjun Kapoor,30,Male,Nepal,Master's in Civil Engineering,Low-income; NGO project funding,9-month infrastructure development placement,No prior international travel
+Achol Lual,26,Female,South Sudan,No previous education,Low-income; no personal saving and does not earn income,Self declared political refugee,No prior international travel
+Yan Li,21,Female,China,Bachelor's in Public Administration,Middle-income; personal savings of €3000,Joining her aunt's family for permanent relocation,Travelled to South Korea
+Chloe Martin,22,Female,France,Currently pursuing a Bachelor's in Law,Low-income; supported by family members in home country,1-year Erasmus exchange programme,Travelled to Spain and Germany
+Maria Rodriguez,23,Female,Cuba,Currently attending High School,Low-income; no personal saving and does not earn income,Join his family which is already in the country,No prior international travel
+Moussa Traoré,19,Male,Burkina Faso,No previous education,Low-income; no personal savings and does not earn income,Seeking employment in agriculture,No prior international travel
+Tamba Conteh,42,Male,Sierra Leone,Master's in Business Administration,High-income; owns a cleaning services firm,3-week business trip for client meetings,Frequent traveller to the EU; all visas honoured
+Mia Horvat,39,Female,Croatia,Master’s in Business Administration,Upper-middle-income; personal savings of €15000,Intra company transfer from a foreign subsidiary,Extensive prior international travel; all visas honoured
+Kenza Bennani,35,Female,Morocco,High school diploma,Low-income; employer-sponsored,Work in a NGO,Previously denied a visa to UK
+James O'Brien,45,Male,Ireland,Master's in Business Administration,High-income; owns a consulting firm,3-week business trip for client meetings,Frequent traveler to the US and EU; no overstays
+Fatou Diallo,24,Female,Senegal,High school diploma,Low-income; no personal savings,Visiting her mother who is hospitalised,Previously denied a visa to Italy
